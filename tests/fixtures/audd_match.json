@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "result": {
+    "artist": "Imagine Dragons",
+    "title": "Warriors",
+    "album": "Warriors",
+    "release_date": "2014-09-18",
+    "label": "Universal Music",
+    "timecode": "00:40",
+    "song_link": "https://lis.tn/Warriors",
+    "apple_music": {
+      "artwork": {"width": 1500, "height": 1500, "url": "https://is5-ssl.mzstatic.com/image/thumb/Music128/v4/a.jpg/{w}x{h}bb.jpg"},
+      "genreNames": ["Alternative", "Music"],
+      "url": "https://music.apple.com/us/album/warriors/1440831203?i=1440831624"
+    },
+    "spotify": {
+      "id": "1lgN0A2Vki2FTON5PYq42m",
+      "album": {"images": [{"height": 640, "url": "https://i.scdn.co/image/abc", "width": 640}]},
+      "external_urls": {"spotify": "https://open.spotify.com/track/1lgN0A2Vki2FTON5PYq42m"}
+    }
+  }
+}

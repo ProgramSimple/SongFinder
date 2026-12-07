@@ -1,0 +1,80 @@
+name: build
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Qt runtime libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libpulse0 libegl1 libgl1 libxkbcommon0 libxkbcommon-x11-0 libfontconfig1 libdbus-1-3
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+        env:
+          QT_QPA_PLATFORM: offscreen
+
+  linux-packages:
+    needs: test
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build .deb and .rpm
+        run: bash packaging/linux/build-packages.sh
+        env:
+          CONTAINER_ENGINE: docker
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-packages
+          path: |
+            dist/*.deb
+            dist/*.rpm
+      - name: Install and start on Debian, Ubuntu and Fedora (software rendering and OpenGL)
+        run: bash packaging/linux/test-packages.sh
+        env:
+          CONTAINER_ENGINE: docker
+
+  windows-installer:
+    needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Inno Setup
+        run: choco install innosetup -y --no-progress
+      - name: Build installer
+        run: powershell -ExecutionPolicy Bypass -File packaging\windows\build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer
+          path: dist/*.exe
+      - name: Install silently and start the installed app
+        shell: pwsh
+        run: |
+          function Start-Checked($exe, $arguments, $what) {
+            $p = Start-Process -FilePath $exe -ArgumentList $arguments -Wait -PassThru
+            if (Test-Path "$env:RUNNER_TEMP\smoke.txt") { Get-Content "$env:RUNNER_TEMP\smoke.txt"; Remove-Item "$env:RUNNER_TEMP\smoke.txt" }
+            if ($p.ExitCode -ne 0) { throw "$what failed with exit code $($p.ExitCode)" }
+            Write-Host "${what}: OK"
+          }
+          $env:SONGFINDER_SMOKE_REPORT = "$env:RUNNER_TEMP\smoke.txt"
+          $setup = (Get-ChildItem dist\SongFinder-Setup-*.exe | Select-Object -First 1).FullName
+          Start-Checked $setup @('/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/ALLUSERS', '/DIR=C:\SongFinderTest') "Silent install"
+          $env:QT_QPA_PLATFORM = 'offscreen'
+          Start-Checked 'C:\SongFinderTest\songfinder.exe' @('--smoke-test') "Installed app, software rendering"
+          Remove-Item Env:\QT_QPA_PLATFORM
+          Start-Checked 'C:\SongFinderTest\songfinder.exe' @('--smoke-test') "Installed app, Direct3D 11"
+          Start-Checked 'C:\SongFinderTest\unins000.exe' @('/VERYSILENT', '/SUPPRESSMSGBOXES') "Silent uninstall"

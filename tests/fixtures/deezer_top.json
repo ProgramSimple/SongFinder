@@ -1,0 +1,36 @@
+{
+ "data": [
+  {
+   "id": 925108,
+   "title": "Don't Stop The Music",
+   "link": "https://www.deezer.com/track/925108",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/8/0/b68999f43dd5f6bc0f6396da4fc0c6c2.mp3?hdnea=exp=1796656415~acl=/api/1/1/b/6/8/0/b68999f43dd5f6bc0f6396da4fc0c6c2.mp3*~data=user_id=0,application_id=42~hmac=9b492dbe4a99c20d3c14aa513a5ef924013e95a5a42f4548dd3add3f01d55e94",
+   "artist": {
+    "id": 564,
+    "name": "Rihanna"
+   },
+   "album": {
+    "id": 104188,
+    "title": "Good Girl Gone Bad: Reloaded",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/500x500-000000-80-0-0.jpg"
+   }
+  },
+  {
+   "id": 118190312,
+   "title": "Love On The Brain",
+   "link": "https://www.deezer.com/track/118190312",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/b/0/a0b84aef4a24a40fff4a01c56fb93496.mp3?hdnea=exp=1796656415~acl=/api/1/1/a/0/b/0/a0b84aef4a24a40fff4a01c56fb93496.mp3*~data=user_id=0,application_id=42~hmac=8eeef10f80f1da559ac3f35550c4100ad7ce9e4b505af0445b8cce36a31241b5",
+   "artist": {
+    "id": 564,
+    "name": "Rihanna"
+   },
+   "album": {
+    "id": 12279688,
+    "title": "ANTI (Deluxe)",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4fc5f387624c25de0ec96b4719e3a36d/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/4fc5f387624c25de0ec96b4719e3a36d/500x500-000000-80-0-0.jpg"
+   }
+  }
+ ]
+}

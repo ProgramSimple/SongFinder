@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Song Finder
+GenericName=Song Identifier
+Comment=Identify the song playing on your computer and find similar music
+Exec=songfinder
+Icon=songfinder
+Terminal=false
+Categories=AudioVideo;Audio;Utility;
+Keywords=music;song;identify;recognize;shazam;
+StartupWMClass=songfinder
