@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "id": 908604632,
+   "title": "Save Your Tears",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/3/0/6030d100df57535a6dd78ee08bf99261.mp3?hdnea=exp=1796656414~acl=/api/1/1/6/0/3/0/6030d100df57535a6dd78ee08bf99261.mp3*~data=user_id=0,application_id=42~hmac=66507423128da358cc72355f78467047e91817cb5b95a8bec6e131d53e24204c",
+   "artist": {
+    "id": 4050205,
+    "name": "The Weeknd"
+   },
+   "album": {
+    "id": 137217782,
+    "title": "After Hours",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/500x500-000000-80-0-0.jpg"
+   }
+  },
+  {
+   "id": 761653142,
+   "title": "Formula (From \"Euphoria: Season 1\" Soundtrack)",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/0/0/9506a03802f1bdbbc77e731f7a331bca.mp3?hdnea=exp=1796656414~acl=/api/1/1/9/5/0/0/9506a03802f1bdbbc77e731f7a331bca.mp3*~data=user_id=0,application_id=42~hmac=28c982683caa3fffbc9f6db846f3a8f3f1a05dae017b0f57f991a17ea753c24f",
+   "artist": {
+    "id": 794548,
+    "name": "Labrinth"
+   },
+   "album": {
+    "id": 112295182,
+    "title": "Euphoria (Original Score from the HBO Series)",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10b85cd52971d6d9f084ced5f1ad8ae4/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/10b85cd52971d6d9f084ced5f1ad8ae4/500x500-000000-80-0-0.jpg"
+   }
+  },
+  {
+   "id": 92826786,
+   "title": "Earned It (Fifty Shades Of Grey) (From The \"Fifty Shades Of Grey\" Soundtrack)",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/e/0/c1e9717c6af3bdc5d5c933fb7852acb8.mp3?hdnea=exp=1796656414~acl=/api/1/1/c/1/e/0/c1e9717c6af3bdc5d5c933fb7852acb8.mp3*~data=user_id=0,application_id=42~hmac=16fe99a6a43387ee56a6aef669ca1c0e0f0b27d5f1dbd7c55e64d1b8417bd48c",
+   "artist": {
+    "id": 4050205,
+    "name": "The Weeknd"
+   },
+   "album": {
+    "id": 9421922,
+    "title": "Earned It (Fifty Shades Of Grey) (From The \"Fifty Shades Of Grey\" Soundtrack)",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbfea307a9af808bf4395b9d78820870/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/dbfea307a9af808bf4395b9d78820870/500x500-000000-80-0-0.jpg"
+   }
+  },
+  {
+   "id": 129568036,
+   "title": "Gangsta",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/9/0/919c6f1489255610cc279bda4e4197a8.mp3?hdnea=exp=1796656414~acl=/api/1/1/9/1/9/0/919c6f1489255610cc279bda4e4197a8.mp3*~data=user_id=0,application_id=42~hmac=01140891d7de56852aa5f1840af0acd5f3199e45bfc2ec335e1716bbeaa8202b",
+   "artist": {
+    "id": 5603027,
+    "name": "Kehlani"
+   },
+   "album": {
+    "id": 13717022,
+    "title": "Suicide Squad: The Album",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/552f4b953a02ecb92268b1c7a80d9b2d/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/552f4b953a02ecb92268b1c7a80d9b2d/500x500-000000-80-0-0.jpg"
+   }
+  },
+  {
+   "id": 1614226302,
+   "title": "Gasoline",
+   "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/0/0/a60773310ab52f0cbed3c3bfbb664ed8.mp3?hdnea=exp=1796656414~acl=/api/1/1/a/6/0/0/a60773310ab52f0cbed3c3bfbb664ed8.mp3*~data=user_id=0,application_id=42~hmac=4a53d2b42b4f8e87c8dd7a695c3eb6faa389af0ab20f3738313a0fbc5fab952c",
+   "artist": {
+    "id": 4050205,
+    "name": "The Weeknd"
+   },
+   "album": {
+    "id": 285757552,
+    "title": "Dawn FM",
+    "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2bad973a4002e46109ff36b91fbcfd7/250x250-000000-80-0-0.jpg",
+    "cover_big": "https://cdn-images.dzcdn.net/images/cover/a2bad973a4002e46109ff36b91fbcfd7/500x500-000000-80-0-0.jpg"
+   }
+  }
+ ]
+}

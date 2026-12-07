@@ -1,0 +1,83 @@
+# nfpm config for the .deb and .rpm packages. Paths are relative to the project root.
+# VERSION is set by build-packages.sh; the PyInstaller bundle is built into build/bundle.
+name: songfinder
+arch: amd64
+platform: linux
+version: ${VERSION}
+release: 1
+section: sound
+priority: optional
+maintainer: Song Finder <songfinder@localhost>
+description: |
+  Identify the song playing on your computer.
+  Song Finder listens to your desktop audio (or a microphone), identifies the
+  song with Shazam (and AudD as a backup) and suggests similar music.
+vendor: Song Finder
+
+contents:
+  - src: build/bundle/songfinder
+    dst: /opt/songfinder
+    type: tree
+  - src: /opt/songfinder/songfinder
+    dst: /usr/bin/songfinder
+    type: symlink
+  - src: packaging/linux/songfinder.desktop
+    dst: /usr/share/applications/songfinder.desktop
+  - src: src/songfinder/assets/songfinder.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/songfinder.svg
+
+scripts:
+  postinstall: packaging/linux/postinstall.sh
+  postremove: packaging/linux/postremove.sh
+
+overrides:
+  deb:
+    depends:
+      - libstdc++6
+      - libgcc-s1
+      - zlib1g
+      - libexpat1
+      - libglib2.0-0 | libglib2.0-0t64
+      - libgbm1
+      - libdrm2
+      - libx11-6
+      - libx11-xcb1
+      - libxcb1
+      - libpulse0
+      - libgl1
+      - libegl1
+      - libfontconfig1
+      - libfreetype6
+      - libdbus-1-3
+      - libxkbcommon0
+      - libxkbcommon-x11-0
+      - libxcb-cursor0
+      - libwayland-client0
+      - libwayland-cursor0
+      - libwayland-egl1
+      - libssl3 | libssl3t64
+  rpm:
+    depends:
+      - libstdc++.so.6()(64bit)
+      - libgcc_s.so.1()(64bit)
+      - libz.so.1()(64bit)
+      - libexpat.so.1()(64bit)
+      - libglib-2.0.so.0()(64bit)
+      - libgbm.so.1()(64bit)
+      - libdrm.so.2()(64bit)
+      - libX11.so.6()(64bit)
+      - libX11-xcb.so.1()(64bit)
+      - libxcb.so.1()(64bit)
+      - pulseaudio-libs
+      - libglvnd-glx
+      - libglvnd-egl
+      - fontconfig
+      - freetype
+      - dbus-libs
+      - libxkbcommon
+      - libxkbcommon-x11
+      - xcb-util-cursor
+      - libwayland-client
+      - libwayland-cursor
+      - libwayland-egl
+      - openssl-libs
