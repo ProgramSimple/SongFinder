@@ -106,3 +106,7 @@ AudD token, the 4–12 second clip is sent to AudD. Your history and settings st
 (`~/.local/share/SongFinder/SongFinder/history.json` and `~/.config/SongFinder/SongFinder.conf` on Linux;
 `%APPDATA%\SongFinder\SongFinder\history.json` and the registry key `HKCU\Software\SongFinder` on Windows).
 The AudD token is stored in the settings file in plain text.
+
+## License
+
+Song Finder is released under the [MIT License](LICENSE).
