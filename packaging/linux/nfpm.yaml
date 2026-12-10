@@ -13,6 +13,7 @@ description: |
   Song Finder listens to your desktop audio (or a microphone), identifies the
   song with Shazam (and AudD as a backup) and suggests similar music.
 vendor: Song Finder
+license: MIT
 
 contents:
   - src: build/bundle/songfinder
